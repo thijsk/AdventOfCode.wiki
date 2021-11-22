@@ -2,9 +2,9 @@ Welcome to the AdventOfCode wiki!
 
 Repos of other team members:
 
-Edwin: https://github.com/edcroes/AdventOfCode2020
-Jos: https://github.com/jvandertil/AdventOfCode2020
-Arian: https://github.com/Zilver47/AdventOfCode2020
-Nico: https://github.com/descalon/aoc2020 
+Edwin: https://github.com/edcroes/AdventOfCode2020  
+Jos: https://github.com/jvandertil/AdventOfCode2020  
+Arian: https://github.com/Zilver47/AdventOfCode2020  
+Nico: https://github.com/descalon/aoc2020   
 
 
